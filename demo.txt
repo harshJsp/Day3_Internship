@@ -1,1 +1,5 @@
-git init : one hidden folder of git is there in file. 
+git init : one hidden folder of git is there in file. (initialize)
+git add . : Added every file in folder (Currently saved on local device)
+git commit -m : coomand to save with a comment
+
+
