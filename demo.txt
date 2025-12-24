@@ -1,0 +1,1 @@
+git init : one hidden folder of git is there in file. 
